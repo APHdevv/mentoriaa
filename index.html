@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>trajeto — Mentoria de Carreira</title>
+<meta name="description" content="Mentoria de carreira para profissionais que querem direção clara. Mais de 6.000 alunos já trilharam o caminho.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/styles.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#conteudo-principal">Pular para o conteúdo</a>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header" id="inicio">
+  <div class="wrap header-inner">
+    <a href="#inicio" class="logo" aria-label="trajeto — página inicial">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 28 28" width="22" height="22" fill="none">
+          <path d="M4 22C4 22 8 6 14 6C20 6 24 22 24 22" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="4" cy="22" r="2" fill="currentColor"/>
+          <circle cx="14" cy="6" r="2" fill="currentColor"/>
+          <circle cx="24" cy="22" r="2" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="logo-word">trajeto<span class="logo-dot">.</span></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navegação principal">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-list" id="navList">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#modulos">Módulos</a></li>
+        <li><a href="#perfil">Perfil do Aluno</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo-principal">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Mentoria de carreira · Turma aberta</p>
+        <h1>Direção clara para quem já sabe trabalhar duro — e agora quer trabalhar certo.</h1>
+        <p class="hero-lead">Um percurso estruturado de mentoria individual e em grupo, criado para profissionais que precisam de estratégia, não de mais motivação.</p>
+
+        <div class="hero-actions">
+          <a href="#modulos" class="btn btn-primary">Garantir minha vaga</a>
+          <a href="#perfil" class="btn btn-ghost">Já sou aluno</a>
+        </div>
+
+        <p class="hero-note">Vagas abertas para a próxima turma · início em 4 semanas</p>
+      </div>
+
+      <div class="hero-stat" role="figure" aria-label="Mais de 6.000 alunos já passaram pela mentoria">
+        <span class="stat-number" data-count-to="6247">0</span>
+        <span class="stat-label">alunos já trilharam<br>este percurso</span>
+        <div class="stat-line" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MÓDULOS ===== -->
+  <section class="modules" id="modulos">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">O percurso</p>
+        <h2>Cinco módulos. Uma direção só.</h2>
+        <p class="section-lead">Cada módulo destrava o próximo. Não é conteúdo solto — é uma sequência pensada para quem vai aplicar, não só assistir.</p>
+      </div>
+
+      <ol class="module-path">
+
+        <li class="module-card">
+          <div class="module-node" aria-hidden="true">01</div>
+          <div class="module-body">
+            <h3>Fundamentos de posicionamento</h3>
+            <p>Clareza sobre onde você está, para onde quer ir e o que te diferencia antes de qualquer movimento de carreira.</p>
+            <a href="#" class="module-link">Acessar módulo <span aria-hidden="true">→</span></a>
+          </div>
+        </li>
+
+        <li class="module-card">
+          <div class="module-node" aria-hidden="true">02</div>
+          <div class="module-body">
+            <h3>Estratégia de carreira</h3>
+            <p>Metas de médio prazo com marcos verificáveis — trocando planos vagos por decisões que você consegue medir.</p>
+            <a href="#" class="module-link">Acessar módulo <span aria-hidden="true">→</span></a>
+          </div>
+        </li>
+
+        <li class="module-card">
+          <div class="module-node" aria-hidden="true">03</div>
+          <div class="module-body">
+            <h3>Rede e reputação</h3>
+            <p>Como construir relações profissionais que geram oportunidades reais, sem depender de sorte ou networking forçado.</p>
+            <a href="#" class="module-link">Acessar módulo <span aria-hidden="true">→</span></a>
+          </div>
+        </li>
+
+        <li class="module-card">
+          <div class="module-node" aria-hidden="true">04</div>
+          <div class="module-body">
+            <h3>Negociação e valor percebido</h3>
+            <p>Argumentação de propostas, aumentos e promoções com base em evidências — não em pedidos.</p>
+            <a href="#" class="module-link">Acessar módulo <span aria-hidden="true">→</span></a>
+          </div>
+        </li>
+
+        <li class="module-card">
+          <div class="module-node" aria-hidden="true">05</div>
+          <div class="module-body">
+            <h3>Consolidação e próximos passos</h3>
+            <p>Revisão do percurso, plano de sustentação dos resultados e definição do próximo ciclo de carreira.</p>
+            <a href="#" class="module-link">Acessar módulo <span aria-hidden="true">→</span></a>
+          </div>
+        </li>
+
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== PERFIL DO ALUNO ===== -->
+  <section class="profile" id="perfil">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Área do aluno</p>
+        <h2>Seu progresso, sincronizado.</h2>
+        <p class="section-lead">Os dados abaixo são carregados da sua conta na nuvem e atualizados a cada módulo concluído.</p>
+      </div>
+
+      <div class="profile-card" id="profileCard" aria-live="polite">
+        <!-- Preenchido via JavaScript a partir do serviço de dados (ver js/script.js) -->
+        <div class="profile-loading" id="profileLoading">Carregando dados do aluno…</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer" id="contato">
+  <div class="wrap footer-inner">
+
+    <div class="footer-brand">
+      <a href="#inicio" class="logo logo-footer" aria-label="trajeto — página inicial">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="20" height="20" fill="none">
+            <path d="M4 22C4 22 8 6 14 6C20 6 24 22 24 22" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            <circle cx="4" cy="22" r="2" fill="currentColor"/>
+            <circle cx="14" cy="6" r="2" fill="currentColor"/>
+            <circle cx="24" cy="22" r="2" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="logo-word">trajeto<span class="logo-dot">.</span></span>
+      </a>
+      <p class="footer-tagline">Mentoria de carreira com direção, não com atalhos.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <ul>
+        <li><a href="mailto:contato@trajeto.com.br">contato@trajeto.com.br</a></li>
+        <li><a href="tel:+551140028922">+55 11 4002-8922</a></li>
+        <li>São Paulo, SP — atendimento remoto</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navegação</h4>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#modulos">Módulos</a></li>
+        <li><a href="#perfil">Perfil do Aluno</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Redes</h4>
+      <ul class="social-list">
+        <li>
+          <a href="#" aria-label="trajeto no LinkedIn">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zm7.5 0h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-6.9c0-1.64-.03-3.75-2.29-3.75-2.29 0-2.64 1.79-2.64 3.63V23h-4V8z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="#" aria-label="trajeto no Instagram">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="#" aria-label="trajeto no YouTube">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="wrap footer-bottom">
+    <p>© <span id="anoAtual">2026</span> trajeto mentoria. Todos os direitos reservados.</p>
+    <p class="footer-legal"><a href="#">Privacidade</a> · <a href="#">Termos de uso</a></p>
+  </div>
+</footer>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
